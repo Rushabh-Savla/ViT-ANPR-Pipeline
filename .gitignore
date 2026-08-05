@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+models/
+output/
+input/
+
+*.onnx
+*.pt
+
+.idea/
+.vscode/
+
+.DS_Store
